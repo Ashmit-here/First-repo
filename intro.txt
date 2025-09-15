@@ -1,0 +1,1 @@
+the problem that i faced during cli classes was that this irritates me very much when i do whole code but when submitting it doesnt passes all the test cases and also it doesnt shows us the error line or errors
